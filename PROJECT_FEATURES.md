@@ -1,7 +1,2 @@
-# Implemented Features
-
-ABC
-DEF
-
-GG
+- project features
 

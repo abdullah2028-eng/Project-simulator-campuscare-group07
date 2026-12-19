@@ -1,7 +1,2 @@
-# Changelog
-
-AB
-CD
-
-GG
-
+- add urgent issue
+- add important issue

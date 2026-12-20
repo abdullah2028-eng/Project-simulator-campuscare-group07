@@ -1,6 +1,3 @@
-CampusCare — Project Features
-Group 07, Section E
-
 ## Abdullah
 - Login: Users log in with username and password to access CampusCare.
 - Logout: Users log out securely and the session ends.
@@ -33,4 +30,5 @@ Group 07, Section E
 - Admin Dashboard: The Admin sees an overview of system activities.
 - Priority Score: The system calculates priority from severity, votes and time.
 - Urgent Issues: Urgent campus issues are identified for quick action.
+
 
